@@ -1,0 +1,3 @@
+- Nueva función de reproyección automática
+- Corrección de nombres en mosaicos
+- Mejor estabilidad
